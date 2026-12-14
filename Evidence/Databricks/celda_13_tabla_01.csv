@@ -1,0 +1,8 @@
+Parámetro,Valor
+Versión de Spark,4.2.0
+Modo de ejecución,Serverless / Spark Connect
+Paralelismo predeterminado,Administrado
+Particiones de shuffle,auto
+Ejecución adaptativa,Administrado
+Consolidación adaptativa de particiones,Administrado
+Zona horaria,America/Bogota

@@ -1,0 +1,19 @@
+Unnamed: 0,Indicador,Resultado
+0,Registros Bronze,243924
+1,Duplicados eliminados,724
+2,Registros deduplicados,243200
+3,Registros en cuarentena,141
+4,Registros Silver,243059
+5,Diferencia de reconciliación,0
+6,Integridad (%),100.0
+7,Categorías geográficas,22
+8,Tipos de emergencia,27
+9,Columnas Silver,18
+10,Registros inválidos publicados,0
+11,Archivos Parquet Silver verificados,96
+12,Archivos Parquet cuarentena verificados,4
+13,Estado de persistencia Silver,VALIDADO
+14,Estado de persistencia cuarentena,VALIDADO
+15,Tamaño Parquet (MiB),8.95
+16,Tiempo de persistencia (s),27.949
+17,Tiempo de ejecución (s),76.26

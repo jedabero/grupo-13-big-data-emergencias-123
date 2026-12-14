@@ -1,0 +1,3 @@
+Unnamed: 0,Estrategia,SortMergeJoin,BroadcastHashJoin,Exchange
+0,Spark base,3,0,7
+1,Spark optimizado,0,3,4

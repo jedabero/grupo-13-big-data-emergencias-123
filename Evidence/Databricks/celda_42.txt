@@ -1,0 +1,13 @@
+                           Indicador   Resultado
+0             Incidentes disponibles      223978
+1                      Fecha inicial  2024-11-01
+2                        Fecha final  2026-10-31
+3              Localidades de Bogotá          20
+4  Categorías geográficas especiales           2
+5                Tipos de emergencia          27
+6                  Tipos principales           6
+7                    Grupos visuales           7
+8            Compatibilidad temporal    VALIDADA
+9           Filtro sin restricciones    VALIDADO
+Tipos principales: ['Heridos accidentales', 'Evento respiratorio', 'Inconsciente o paro cardiorrespiratorio', 'Trastorno mental', 'Enfermo', 'Convulsión']
+Configuración del dashboard: EXITOSA

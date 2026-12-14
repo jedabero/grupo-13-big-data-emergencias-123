@@ -1,0 +1,10 @@
+Componente,Valor
+Sistema operativo,Linux
+Python,3.12.3
+PySpark,4.3.0.dev0+databricks.connect.19.1
+Prefect,3.9.8
+Pandas,2.3.3
+Plotly,7.2.0
+CPU disponibles,Administrados por Serverless
+RAM total (GiB),No comparable con Spark remoto
+RAM disponible (GiB),No comparable con Spark remoto

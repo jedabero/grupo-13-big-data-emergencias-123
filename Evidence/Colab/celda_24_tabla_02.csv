@@ -1,0 +1,6 @@
+Unnamed: 0,Tabla,Columnas,Tamaño (MiB)
+0,fact_incidentes,7,3.8474
+1,dim_tiempo,7,0.0064
+2,dim_localidad,2,0.0012
+3,dim_emergencia,2,0.0035
+4,vista_analitica,14,3.9771

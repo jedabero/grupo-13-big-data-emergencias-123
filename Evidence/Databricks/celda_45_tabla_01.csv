@@ -1,0 +1,6 @@
+Unnamed: 0,Escenario,Fecha inicial,Fecha final,Localidad,Tipos seleccionados,Incidentes esperados,Incidentes filtrados,Diferencia,Gráficos validados,Tarjetas generadas,Tiempo (s),Estado
+0,E1. General,2024-11-01,2026-10-31,Todas las localidades,27,223978,223978,0,7,6,1.6567,APROBADO
+1,E2. Primer trimestre,2024-11-01,2025-01-31,Todas las localidades,27,30457,30457,0,7,6,0.7021,APROBADO
+2,E3. Kennedy,2024-11-01,2026-10-31,Kennedy,27,31519,31519,0,7,6,0.823,APROBADO
+3,E4. Heridos accidentales,2024-11-01,2026-10-31,Todas las localidades,1,52139,52139,0,7,6,1.0502,APROBADO
+4,E5. Filtros combinados,2026-10-01,2026-10-31,Suba,3,350,350,0,7,6,0.608,APROBADO

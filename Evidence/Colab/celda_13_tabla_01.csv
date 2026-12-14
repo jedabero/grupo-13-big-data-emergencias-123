@@ -1,0 +1,8 @@
+Unnamed: 0,Parámetro,Valor
+0,Versión de Spark,4.0.0
+1,Modo de ejecución,local[*]
+2,Paralelismo predeterminado,2
+3,Particiones de shuffle,4
+4,Ejecución adaptativa,true
+5,Consolidación adaptativa de particiones,true
+6,Zona horaria,America/Bogota

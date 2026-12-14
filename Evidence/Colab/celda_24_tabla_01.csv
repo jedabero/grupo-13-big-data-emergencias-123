@@ -1,0 +1,20 @@
+Unnamed: 0,Indicador,Resultado
+0,Registros Silver,243059
+1,Incidentes únicos Gold,223978
+2,Registros asociados,243059
+3,Diferencia de reconciliación,0
+4,Integridad (%),100.0
+5,Referencias dimensionales inválidas,0
+6,Dimensión tiempo,730
+7,Dimensión localidad,22
+8,Dimensión emergencia,27
+9,Días con incidentes,730
+10,Períodos disponibles,24
+11,Registros vista analítica,223978
+12,Columnas vista analítica,14
+13,Tablas publicadas y verificadas,5
+14,Archivos Parquet verificados,56
+15,Estado de persistencia,VALIDADO
+16,Tamaño total Gold (MiB),7.84
+17,Tiempo de persistencia (s),25.7127
+18,Tiempo de ejecución (s),69.42

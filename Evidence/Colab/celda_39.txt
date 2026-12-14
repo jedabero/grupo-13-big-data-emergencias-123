@@ -1,0 +1,72 @@
+INFO:prefect:Starting temporary server on http://127.0.0.1:8572
+See https://www.prefect.io/docs/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+INFO:prefect.flow_runs:Beginning flow run 'rough-bulldog' for flow 'Pipeline Emergencias Bogotá 123'
+INFO:prefect.task_runs:Iniciando etapa: Ingesta
+INFO:prefect.task_runs:Todos los archivos son válidos.
+INFO:prefect.task_runs:Scraping y descarga omitidos.
+INFO:prefect.task_runs:Etapa completada: Ingesta | 0.3896 s
+INFO:prefect.task_runs:Finished in state Completed()
+INFO:prefect.task_runs:Iniciando etapa: Bronze
+INFO:prefect.task_runs:emergencias_bronze.parquet | 243,924 registros | 24 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:Etapa completada: Bronze | 16.836 s
+INFO:prefect.task_runs:Finished in state Completed()
+INFO:prefect.task_runs:Iniciando etapa: Silver
+INFO:prefect.task_runs:emergencias_silver.parquet | 243,059 registros | 96 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:emergencias_cuarentena.parquet | 141 registros | 4 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:Etapa completada: Silver | 63.306 s
+INFO:prefect.task_runs:Finished in state Completed()
+INFO:prefect.task_runs:Iniciando etapa: Gold
+INFO:prefect.task_runs:dim_tiempo.parquet | 730 registros | 2 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:dim_localidad.parquet | 22 registros | 1 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:dim_emergencia.parquet | 27 registros | 1 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:fact_incidentes.parquet | 223,978 registros | 4 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:vista_analitica.parquet | 223,978 registros | 48 archivos | PERSISTENCIA VALIDADA
+INFO:prefect.task_runs:Etapa completada: Gold | 63.9412 s
+INFO:prefect.task_runs:Finished in state Completed()
+INFO:prefect.task_runs:Iniciando etapa: Validación
+INFO:prefect.task_runs:Etapa completada: Validación | 31.8304 s
+INFO:prefect.task_runs:Finished in state Completed()
+INFO:prefect.flow_runs:Pipeline completado en 176.4686 segundos.
+INFO:prefect.flow_runs:Finished in state Completed()
+
+
+RESUMEN DE EJECUCIÓN DEL PIPELINE
+
+        Etapa      Estado  Tiempo_s
+0     Ingesta  COMPLETADO    0.3896
+1      Bronze  COMPLETADO   16.8360
+2      Silver  COMPLETADO   63.3060
+3        Gold  COMPLETADO   63.9412
+4  Validación  COMPLETADO   31.8304
+             Indicador   Resultado
+0               Estado  COMPLETADO
+1     Meses procesados          24
+2        Registros Raw      243924
+3     Registros Silver      243059
+4      Incidentes Gold      223978
+5  Controles aprobados          20
+6     Tiempo total (s)    176.4686
+VALIDACIÓN INTEGRAL
+
+                               Control  Resultado   Detalle
+0                 Persistencia: Bronze       True  APROBADO
+1                 Persistencia: Silver       True  APROBADO
+2             Persistencia: Cuarentena       True  APROBADO
+3        Persistencia: fact_incidentes       True  APROBADO
+4             Persistencia: dim_tiempo       True  APROBADO
+5          Persistencia: dim_localidad       True  APROBADO
+6         Persistencia: dim_emergencia       True  APROBADO
+7        Persistencia: vista_analitica       True  APROBADO
+8         Cobertura mensual de ingesta       True  APROBADO
+9            Reconciliación Raw-Bronze       True  APROBADO
+10       Reconciliación mensual Bronze       True  APROBADO
+11        Reconciliación Bronze-Silver       True  APROBADO
+12    Consistencia de Silver publicado       True  APROBADO
+13          Reconciliación Silver-Gold       True  APROBADO
+14       Integridad de las dimensiones       True  APROBADO
+15     Integridad y unicidad de hechos       True  APROBADO
+16  Integridad referencial de la vista       True  APROBADO
+17         Reconciliación hechos-vista       True  APROBADO
+18             Cobertura temporal Gold       True  APROBADO
+19           Estructura para dashboard       True  APROBADO
+Pipeline orquestado: EXITOSO

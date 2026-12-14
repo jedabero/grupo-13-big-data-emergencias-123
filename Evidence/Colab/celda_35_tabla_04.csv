@@ -1,0 +1,7 @@
+Unnamed: 0,Indicador,Resultado
+0,Mejor número de particiones shuffle,2.0
+1,Mejor tiempo mediana (s),4.1373
+2,Factor de volumen 24M vs 6M,3.6812
+3,Factor de tiempo 24M vs 6M,3.135
+4,Aceleración Partition Pruning,1.2483
+5,Reducción tiempo Partition Pruning (%),19.8916

@@ -1,0 +1,5 @@
+entorno,ejecucion,ingesta_s,bronze_s,silver_s,gold_s,validacion_s,total_s,controles_aprobados
+Colab,V2,0.3896,16.8360,63.3060,63.9412,31.8304,176.4686,20
+Databricks,E1,8.1358,96.5469,132.6971,157.0463,38.2933,435.0249,20
+Databricks,E2,7.5005,95.5475,125.5022,153.4116,35.6185,419.5293,20
+Databricks,E3,1.7111,97.2084,125.6385,161.6438,33.2206,421.7709,20

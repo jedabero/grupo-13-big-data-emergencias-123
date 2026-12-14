@@ -1,0 +1,3 @@
+Unnamed: 0,Estrategia,Ejecuciones,Tiempo_promedio_s,Tiempo_mediana_s,Desviacion_estandar_s,Tiempo_minimo_s,Tiempo_maximo_s,Throughput_promedio_reg_s
+0,Spark base,5,2.7615,2.7251,0.5985,2.1941,3.7505,83824.0908
+1,Spark optimizado,5,1.0054,0.9667,0.1555,0.82,1.2166,227039.4444

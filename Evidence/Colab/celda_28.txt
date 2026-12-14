@@ -1,0 +1,59 @@
+Calentamiento de Pandas...
+Calentamiento de PySpark...
+Equivalencia inicial: CONFIRMADA
+Pandas | Ejecución 1 | 1.5705 s
+PySpark | Ejecución 1 | 14.0549 s
+PySpark | Ejecución 2 | 19.2914 s
+Pandas | Ejecución 2 | 1.8985 s
+Pandas | Ejecución 3 | 1.2813 s
+PySpark | Ejecución 3 | 15.2850 s
+PySpark | Ejecución 4 | 14.8300 s
+Pandas | Ejecución 4 | 1.2177 s
+Pandas | Ejecución 5 | 1.2248 s
+PySpark | Ejecución 5 | 14.2103 s
+
+RESULTADOS INDIVIDUALES
+
+     Motor  Ejecucion  Tiempo_s  Registros_entrada  Incidentes_salida  \
+0   Pandas          1    1.5705             243059             223978   
+1  PySpark          1   14.0549             243059             223978   
+2  PySpark          2   19.2914             243059             223978   
+3   Pandas          2    1.8985             243059             223978   
+4   Pandas          3    1.2813             243059             223978   
+5  PySpark          3   15.2850             243059             223978   
+6  PySpark          4   14.8300             243059             223978   
+7   Pandas          4    1.2177             243059             223978   
+8   Pandas          5    1.2248             243059             223978   
+9  PySpark          5   14.2103             243059             223978   
+
+   Throughput_reg_s  Resultado_equivalente  
+0       154764.5622                   True  
+1        17293.5225                   True  
+2        12599.3549                   True  
+3       128023.8536                   True  
+4       189700.4841                   True  
+5        15901.8111                   True  
+6        16389.7122                   True  
+7       199600.2506                   True  
+8       198455.1048                   True  
+9        17104.3997                   True  
+
+RESUMEN COMPARATIVO
+
+     Motor  Ejecuciones  Tiempo_promedio_s  Tiempo_mediana_s  \
+0   Pandas            5             1.4386            1.2813   
+1  PySpark            5            15.5343           14.8300   
+
+   Desviacion_estandar_s  Tiempo_minimo_s  Tiempo_maximo_s  \
+0                 0.2950           1.2177           1.8985   
+1                 2.1573          14.0549          19.2914   
+
+   Throughput_promedio_reg_s  
+0                174108.8511  
+1                 15857.7601  
+                    Indicador Resultado
+0            Motor más rápido    Pandas
+1       Factor de aceleración   11.5744
+2    Reducción del tiempo (%)   91.3602
+3  Equivalencia de resultados      True
+Benchmark de motores: EXITOSO

@@ -1,0 +1,21 @@
+Unnamed: 0,Control,Resultado,Detalle
+0,Persistencia: Bronze,True,APROBADO
+1,Persistencia: Silver,True,APROBADO
+2,Persistencia: Cuarentena,True,APROBADO
+3,Persistencia: fact_incidentes,True,APROBADO
+4,Persistencia: dim_tiempo,True,APROBADO
+5,Persistencia: dim_localidad,True,APROBADO
+6,Persistencia: dim_emergencia,True,APROBADO
+7,Persistencia: vista_analitica,True,APROBADO
+8,Cobertura mensual de ingesta,True,APROBADO
+9,Reconciliación Raw-Bronze,True,APROBADO
+10,Reconciliación mensual Bronze,True,APROBADO
+11,Reconciliación Bronze-Silver,True,APROBADO
+12,Consistencia de Silver publicado,True,APROBADO
+13,Reconciliación Silver-Gold,True,APROBADO
+14,Integridad de las dimensiones,True,APROBADO
+15,Integridad y unicidad de hechos,True,APROBADO
+16,Integridad referencial de la vista,True,APROBADO
+17,Reconciliación hechos-vista,True,APROBADO
+18,Cobertura temporal Gold,True,APROBADO
+19,Estructura para dashboard,True,APROBADO

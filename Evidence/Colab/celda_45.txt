@@ -1,0 +1,42 @@
+E1. General | 223,978 incidentes | APROBADO
+E2. Primer trimestre | 30,457 incidentes | APROBADO
+E3. Kennedy | 31,519 incidentes | APROBADO
+E4. Heridos accidentales | 52,139 incidentes | APROBADO
+E5. Filtros combinados | 350 incidentes | APROBADO
+
+VALIDACIÓN FUNCIONAL
+
+                  Escenario Fecha inicial Fecha final              Localidad  \
+0               E1. General    2024-11-01  2026-10-31  Todas las localidades   
+1      E2. Primer trimestre    2024-11-01  2025-01-31  Todas las localidades   
+2               E3. Kennedy    2024-11-01  2026-10-31                Kennedy   
+3  E4. Heridos accidentales    2024-11-01  2026-10-31  Todas las localidades   
+4    E5. Filtros combinados    2026-10-01  2026-10-31                   Suba   
+
+   Tipos seleccionados  Incidentes esperados  Incidentes filtrados  \
+0                   27                223978                223978   
+1                   27                 30457                 30457   
+2                   27                 31519                 31519   
+3                    1                 52139                 52139   
+4                    3                   350                   350   
+
+   Diferencia  Gráficos validados  Tarjetas generadas  Tiempo (s)    Estado  
+0           0                   7                   6      4.9366  APROBADO  
+1           0                   7                   6      1.1719  APROBADO  
+2           0                   7                   6      1.1589  APROBADO  
+3           0                   7                   6      1.4069  APROBADO  
+4           0                   7                   6      0.3543  APROBADO  
+
+RESUMEN DE VALIDACIÓN
+
+                            Indicador Resultado
+0                Escenarios evaluados         5
+1                Escenarios aprobados         5
+2  Validaciones numéricas de gráficos        35
+3                  Tarjetas generadas        30
+4   Diferencia acumulada de registros         0
+5      Filtro sin tipos seleccionados  VALIDADO
+6         Tiempo total de pruebas (s)    9.0286
+
+Evidencias exportadas correctamente.
+Validación funcional del dashboard: EXITOSA

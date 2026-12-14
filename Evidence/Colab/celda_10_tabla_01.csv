@@ -1,0 +1,25 @@
+Unnamed: 0,periodo,registros,codificacion,cobertura_pct,registros_fuera_periodo,fechas_invalidas,estado
+0,2024-11,11159,cp850,99.5609,5,44,Reutilizado
+1,2024-12,12035,cp850,99.2023,4,92,Reutilizado
+2,2025-01,10246,cp850,99.9512,5,0,Reutilizado
+3,2025-02,10497,cp850,99.9524,5,0,Reutilizado
+4,2025-03,11626,cp850,99.9398,7,0,Reutilizado
+5,2025-04,10706,cp850,99.972,3,0,Reutilizado
+6,2025-05,10703,cp850,99.972,3,0,Reutilizado
+7,2025-06,9766,cp850,99.9795,2,0,Reutilizado
+8,2025-07,9868,cp850,99.9595,4,0,Reutilizado
+9,2025-08,10603,cp850,99.9057,10,0,Reutilizado
+10,2025-09,11433,cp850,99.965,4,0,Reutilizado
+11,2025-10,11008,cp850,99.9455,6,0,Reutilizado
+12,2025-11,10946,cp850,99.9452,6,0,Reutilizado
+13,2025-12,10400,cp850,99.9327,7,0,Reutilizado
+14,2026-01,9450,cp850,99.9471,5,0,Reutilizado
+15,2026-02,8963,cp850,99.9331,6,0,Reutilizado
+16,2026-03,9862,cp850,99.9087,9,0,Reutilizado
+17,2026-04,9310,cp850,99.9033,9,0,Reutilizado
+18,2026-05,9281,cp850,99.8923,10,0,Reutilizado
+19,2026-06,9206,cp850,99.9457,5,0,Reutilizado
+20,2026-07,8965,utf-8-sig,99.9665,3,0,Reutilizado
+21,2026-08,9204,utf-8-sig,99.9565,4,0,Reutilizado
+22,2026-09,9265,utf-8-sig,99.9137,8,0,Reutilizado
+23,2026-10,9422,utf-8-sig,99.9575,4,0,Reutilizado

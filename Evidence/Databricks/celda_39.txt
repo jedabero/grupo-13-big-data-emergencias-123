@@ -1,0 +1,68 @@
+18:09:05.162 | INFO    | prefect - Starting temporary server on http://127.0.0.1:8974
+See https://www.prefect.io/docs/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+
+18:09:18.085 | INFO    | Flow run 'incredible-shrew' - Beginning flow run 'incredible-shrew' for flow 'Pipeline Emergencias Bogotá 123'
+
+18:09:18.902 | INFO    | Task run 'Ingesta automatizada-36e' - Iniciando etapa: Ingesta
+
+18:09:25.752 | INFO    | Task run 'Ingesta automatizada-36e' - Todos los archivos son válidos.
+
+18:09:25.756 | INFO    | Task run 'Ingesta automatizada-36e' - Scraping y descarga omitidos.
+
+18:09:26.354 | INFO    | Task run 'Ingesta automatizada-36e' - Etapa completada: Ingesta | 7.5005 s
+
+18:09:26.358 | INFO    | Task run 'Ingesta automatizada-36e' - Finished in state Completed()
+
+18:09:26.591 | INFO    | Task run 'Construcción Bronze-1bb' - Iniciando etapa: Bronze
+
+18:11:00.304 | INFO    | Task run 'Construcción Bronze-1bb' - emergencias_bronze.parquet | 243,924 registros | 24 archivos | PERSISTENCIA VALIDADA
+
+18:11:02.208 | INFO    | Task run 'Construcción Bronze-1bb' - Etapa completada: Bronze | 95.5475 s
+
+18:11:02.211 | INFO    | Task run 'Construcción Bronze-1bb' - Finished in state Completed()
+
+18:11:02.474 | INFO    | Task run 'Construcción Silver-8bd' - Iniciando etapa: Silver
+
+18:12:48.455 | INFO    | Task run 'Construcción Silver-8bd' - emergencias_silver.parquet | 243,059 registros | 24 archivos | PERSISTENCIA VALIDADA
+
+18:12:56.342 | INFO    | Task run 'Construcción Silver-8bd' - emergencias_cuarentena.parquet | 141 registros | 1 archivos | PERSISTENCIA VALIDADA
+
+18:13:07.981 | INFO    | Task run 'Construcción Silver-8bd' - Etapa completada: Silver | 125.5022 s
+
+18:13:07.985 | INFO    | Task run 'Construcción Silver-8bd' - Finished in state Completed()
+
+18:13:08.306 | INFO    | Task run 'Construcción Gold-835' - Iniciando etapa: Gold
+
+18:13:30.604 | INFO    | Task run 'Construcción Gold-835' - dim_tiempo.parquet | 730 registros | 2 archivos | PERSISTENCIA VALIDADA
+
+18:13:40.575 | INFO    | Task run 'Construcción Gold-835' - dim_localidad.parquet | 22 registros | 1 archivos | PERSISTENCIA VALIDADA
+
+18:13:47.878 | INFO    | Task run 'Construcción Gold-835' - dim_emergencia.parquet | 27 registros | 1 archivos | PERSISTENCIA VALIDADA
+
+18:13:56.106 | INFO    | Task run 'Construcción Gold-835' - fact_incidentes.parquet | 223,978 registros | 1 archivos | PERSISTENCIA VALIDADA
+
+18:15:23.338 | INFO    | Task run 'Construcción Gold-835' - vista_analitica.parquet | 223,978 registros | 24 archivos | PERSISTENCIA VALIDADA
+
+18:15:41.690 | INFO    | Task run 'Construcción Gold-835' - Etapa completada: Gold | 153.4116 s
+
+18:15:41.693 | INFO    | Task run 'Construcción Gold-835' - Finished in state Completed()
+
+18:15:41.943 | INFO    | Task run 'Validación integral-8a8' - Iniciando etapa: Validación
+
+18:16:17.614 | INFO    | Task run 'Validación integral-8a8' - Etapa completada: Validación | 35.6185 s
+
+18:16:17.618 | INFO    | Task run 'Validación integral-8a8' - Finished in state Completed()
+
+18:16:17.935 | INFO    | Flow run 'incredible-shrew' - Pipeline completado en 419.5293 segundos.
+
+18:16:17.954 | INFO    | Flow run 'incredible-shrew' - Finished in state Completed()
+
+
+RESUMEN DE EJECUCIÓN DEL PIPELINE
+
+
+
+VALIDACIÓN INTEGRAL
+
+
+Pipeline orquestado: EXITOSO

@@ -1,0 +1,35 @@
+dim_tiempo.parquet | 730 registros | 2 archivos | PERSISTENCIA VALIDADA
+dim_localidad.parquet | 22 registros | 1 archivos | PERSISTENCIA VALIDADA
+dim_emergencia.parquet | 27 registros | 1 archivos | PERSISTENCIA VALIDADA
+fact_incidentes.parquet | 223,978 registros | 4 archivos | PERSISTENCIA VALIDADA
+vista_analitica.parquet | 223,978 registros | 48 archivos | PERSISTENCIA VALIDADA
+
+                              Indicador Resultado
+0                      Registros Silver    243059
+1                Incidentes únicos Gold    223978
+2                   Registros asociados    243059
+3          Diferencia de reconciliación         0
+4                        Integridad (%)     100.0
+5   Referencias dimensionales inválidas         0
+6                      Dimensión tiempo       730
+7                   Dimensión localidad        22
+8                  Dimensión emergencia        27
+9                   Días con incidentes       730
+10                 Períodos disponibles        24
+11            Registros vista analítica    223978
+12             Columnas vista analítica        14
+13      Tablas publicadas y verificadas         5
+14         Archivos Parquet verificados        56
+15               Estado de persistencia  VALIDADO
+16              Tamaño total Gold (MiB)      7.84
+17           Tiempo de persistencia (s)   25.7127
+18              Tiempo de ejecución (s)     69.42
+INVENTARIO DEL MODELO DIMENSIONAL
+
+             Tabla  Columnas  Tamaño (MiB)
+0  fact_incidentes         7        3.8474
+1       dim_tiempo         7        0.0064
+2    dim_localidad         2        0.0012
+3   dim_emergencia         2        0.0035
+4  vista_analitica        14        3.9771
+Construcción de Gold: EXITOSA

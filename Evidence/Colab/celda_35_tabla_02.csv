@@ -1,0 +1,5 @@
+Unnamed: 0,Meses,Particiones_shuffle,Ejecuciones,Registros_entrada,Incidentes_salida,Tiempo_promedio_s,Tiempo_mediana_s,Desviacion_estandar_s,Throughput_promedio_reg_s,Factor_volumen,Factor_tiempo
+0,6,4,3,66028,60438,1.4646,1.3518,0.2826,46129.3074,1.0,1.0
+1,12,4,3,129193,118409,2.2972,2.2936,0.2847,56822.123,1.9566,1.6967
+2,18,4,3,187881,172739,3.3238,3.2702,0.252,56738.2332,2.8455,2.4191
+3,24,4,3,243059,223978,4.4541,4.238,0.4215,54881.1045,3.6812,3.135

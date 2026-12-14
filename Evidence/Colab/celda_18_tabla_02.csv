@@ -1,0 +1,12 @@
+Unnamed: 0,Indicador,Resultado
+0,Archivos procesados,24
+1,Registros esperados,243924
+2,Registros Bronze,243924
+3,Columnas,13
+4,Períodos reconciliados,24
+5,Integridad (%),100.0
+6,Archivos Parquet verificados,24
+7,Estado de persistencia,VALIDADO
+8,Tamaño Parquet (MiB),4.48
+9,Tiempo de persistencia (s),16.6815
+10,Tiempo de ejecución (s),30.98

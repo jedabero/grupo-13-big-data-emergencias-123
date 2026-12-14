@@ -1,0 +1,58 @@
+emergencias_silver.parquet | 243,059 registros | 96 archivos | PERSISTENCIA VALIDADA
+emergencias_cuarentena.parquet | 141 registros | 4 archivos | PERSISTENCIA VALIDADA
+
+                                  Indicador Resultado
+0                          Registros Bronze    243924
+1                     Duplicados eliminados       724
+2                    Registros deduplicados    243200
+3                   Registros en cuarentena       141
+4                          Registros Silver    243059
+5              Diferencia de reconciliación         0
+6                            Integridad (%)     100.0
+7                    Categorías geográficas        22
+8                       Tipos de emergencia        27
+9                           Columnas Silver        18
+10           Registros inválidos publicados         0
+11      Archivos Parquet Silver verificados        96
+12  Archivos Parquet cuarentena verificados         4
+13            Estado de persistencia Silver  VALIDADO
+14        Estado de persistencia cuarentena  VALIDADO
+15                     Tamaño Parquet (MiB)      8.95
+16               Tiempo de persistencia (s)    27.949
+17                  Tiempo de ejecución (s)     76.26
+CUARENTENA
+
+        MOTIVO_CUARENTENA  count
+0  FECHA_NO_INTERPRETABLE    136
+1   FUERA_PERIODO_ESTUDIO      5
+TIPOS DE EMERGENCIA HOMOLOGADOS
+
+                                      TIPO_INCIDENTE_EST  count
+0                          HERIDO - HERIDOS ACCIDENTALES  60116
+1                           EVERES - EVENTO RESPIRATORIO  25497
+2   INCONSCIEN - INCONSCIENTE O PARO CARDIORRESPIRATORIO  23469
+3                           TRASTMENT - TRASTORNO MENTAL  22436
+4                                                ENFERMO  22236
+5                                CONVULSIÓN - CONVULSIÓN  20293
+6                           INTSUI - INTENTO DE SUICIDIO  15404
+7                                DOLTOR - DOLOR TORÁCICO  10971
+8               SINTOGASTR - SÍNTOMAS GASTROINTESTINALES   7396
+9                       ACV - ACCIDENTE CEREBRO VASCULAR   7109
+10                              CAIALT - CAÍDA DE ALTURA   6289
+11                          AMESUI - AMENAZA DE SUICIDIO   5382
+12                    PATGIN - PATOLOGÍA GINECOBSTÉTRICA   5161
+13                                  INTOX - INTOXICACIÓN   3507
+14                               ACOMPAÑAMIENTO A EVENTO   3119
+15                          VIOSEXUAL - VIOLENCIA SEXUAL   2337
+16                                   MALTRATO - MALTRATO   1246
+17                               QUEMADURAS - QUEMADURAS    363
+18                             SANVAG - SANGRADO VAGINAL    307
+19                  ELECTROCUC - ELECTROCUCIÓN / RESCATE    172
+20                                            APOYO CRUE    167
+21                                        SIN DETERMINAR     28
+22                                           RIÑA - RIÑA     17
+23                        ACCTRA - ACCIDENTE DE TRÁNSITO     14
+24                        ACCAVI - ACCIDENTE DE AVIACIÓN     11
+25                                        EVENTO NATURAL     10
+26                                    SOLICITUD DE APOYO      2
+Construcción de Silver: EXITOSA

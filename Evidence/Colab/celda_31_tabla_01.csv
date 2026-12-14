@@ -1,0 +1,11 @@
+Unnamed: 0,Estrategia,Ejecucion,Tiempo_s,Registros,Throughput_reg_s,Control_equivalente
+0,Spark base,1,2.7381,223978,81801.05,True
+1,Spark optimizado,1,1.2166,223978,184098.2425,True
+2,Spark optimizado,2,0.9219,223978,242948.7772,True
+3,Spark base,2,2.7251,223978,82190.8533,True
+4,Spark base,3,3.7505,223978,59719.0882,True
+5,Spark optimizado,3,0.9667,223978,231681.8808,True
+6,Spark optimizado,4,1.1015,223978,203333.9155,True
+7,Spark base,4,2.1941,223978,102083.0696,True
+8,Spark base,5,2.3999,223978,93326.3928,True
+9,Spark optimizado,5,0.82,223978,273134.406,True

@@ -1,0 +1,10 @@
+Unnamed: 0,Componente,Valor
+0,Sistema operativo,Linux
+1,Python,3.13.18
+2,PySpark,4.0.0
+3,Prefect,3.9.8
+4,Pandas,2.2.3
+5,Plotly,5.24.1
+6,CPU disponibles,2
+7,RAM total (GiB),12.67
+8,RAM disponible (GiB),11.0

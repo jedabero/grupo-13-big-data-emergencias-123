@@ -1,0 +1,3 @@
+Unnamed: 0,Estrategia,Ejecuciones,Incidentes,Tiempo_promedio_s,Tiempo_mediana_s,Desviacion_estandar_s,Archivos_totales,Archivos_elegibles,Tamano_total_MiB,Tamano_elegible_MiB
+0,Particionado,3,8740,0.158,0.1564,0.0139,24,1,3.8448,0.1557
+1,Sin particionar,3,8740,0.2613,0.1953,0.1207,2,2,3.6901,3.6901

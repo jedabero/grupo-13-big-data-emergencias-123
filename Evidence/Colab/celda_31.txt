@@ -1,0 +1,67 @@
+Calentamiento: Spark base
+Calentamiento: Spark optimizado
+Equivalencia inicial: CONFIRMADA
+Estrategias físicas: CONFIRMADAS
+Spark base | Ejecución 1 | 2.7381 s
+Spark optimizado | Ejecución 1 | 1.2166 s
+Spark optimizado | Ejecución 2 | 0.9219 s
+Spark base | Ejecución 2 | 2.7251 s
+Spark base | Ejecución 3 | 3.7505 s
+Spark optimizado | Ejecución 3 | 0.9667 s
+Spark optimizado | Ejecución 4 | 1.1015 s
+Spark base | Ejecución 4 | 2.1941 s
+Spark base | Ejecución 5 | 2.3999 s
+Spark optimizado | Ejecución 5 | 0.8200 s
+Configuración original de Spark: RESTAURADA
+
+RESULTADOS INDIVIDUALES
+
+         Estrategia  Ejecucion  Tiempo_s  Registros  Throughput_reg_s  \
+0        Spark base          1    2.7381     223978        81801.0500   
+1  Spark optimizado          1    1.2166     223978       184098.2425   
+2  Spark optimizado          2    0.9219     223978       242948.7772   
+3        Spark base          2    2.7251     223978        82190.8533   
+4        Spark base          3    3.7505     223978        59719.0882   
+5  Spark optimizado          3    0.9667     223978       231681.8808   
+6  Spark optimizado          4    1.1015     223978       203333.9155   
+7        Spark base          4    2.1941     223978       102083.0696   
+8        Spark base          5    2.3999     223978        93326.3928   
+9  Spark optimizado          5    0.8200     223978       273134.4060   
+
+   Control_equivalente  
+0                 True  
+1                 True  
+2                 True  
+3                 True  
+4                 True  
+5                 True  
+6                 True  
+7                 True  
+8                 True  
+9                 True  
+
+RESUMEN COMPARATIVO
+
+         Estrategia  Ejecuciones  Tiempo_promedio_s  Tiempo_mediana_s  \
+0        Spark base            5             2.7615            2.7251   
+1  Spark optimizado            5             1.0054            0.9667   
+
+   Desviacion_estandar_s  Tiempo_minimo_s  Tiempo_maximo_s  \
+0                 0.5985           2.1941           3.7505   
+1                 0.1555           0.8200           1.2166   
+
+   Throughput_promedio_reg_s  
+0                 83824.0908  
+1                227039.4444  
+                    Indicador         Resultado
+0       Estrategia más rápida  Spark optimizado
+1       Factor de aceleración            2.8188
+2    Reducción del tiempo (%)           64.5243
+3  Equivalencia de resultados              True
+
+ESTRATEGIAS DE EJECUCIÓN FÍSICA
+
+         Estrategia  SortMergeJoin  BroadcastHashJoin  Exchange
+0        Spark base              3                  0         7
+1  Spark optimizado              0                  3         4
+Benchmark de optimización: EXITOSO

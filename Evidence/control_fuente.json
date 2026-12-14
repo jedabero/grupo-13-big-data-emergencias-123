@@ -1,0 +1,11 @@
+{
+  "metodo": "SHA-256 de JSON de pares tipo de celda y contenido fuente, UTF-8, separadores compactos, sin metadatos ni salidas",
+  "sha256": "3134f7907be00c5820080ba109986e1035309f92b202380e5a81d62bcba6015f",
+  "celdas": 47,
+  "coincidencia_exacta_de_fuentes": true,
+  "archivos": [
+    "Unidad5_Emergencias123_Multiplataforma_Candidata.ipynb",
+    "Unidad5_Emergencias123_V2 (1).ipynb",
+    "Unidad5_Emergencias123_V2 (2).ipynb"
+  ]
+}

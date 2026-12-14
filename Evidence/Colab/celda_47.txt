@@ -1,0 +1,12 @@
+          tabla  registros                                                 sha256_semantico
+         Bronze     243924 6ad905480d09c9d2b95a66ae6ea13124a52b71afab027f79c491abe37ce76357
+         Silver     243059 c409a05d0bc2b6c18ca2a0585c4ed9917ef6fc4b4e015f16e7bb0e7579906aea
+     Cuarentena        141 8ee9e227716c751d8fe23ed7e1ba9ac66558c47b484b6fd62f42bd9962f53f0a
+fact_incidentes     223978 9ca32ff6394edf5733920caaea32a2abbc131fad2be891de615e2eb92413eed6
+     dim_tiempo        730 02e89ed5b1d13bdee6e4bd5bbce6a81f39b7e682b8b8acacbd1dc3c3bfefc2aa
+  dim_localidad         22 2d8eaea36e50423f0a47b38615057b06b116424bade91829b8ba8ff3a94e13ac
+ dim_emergencia         27 0cdb5dad93bb4e5ca0b6bb372ebd2818f47c30d4375675caff2c738c51b5c260
+vista_analitica     223978 aa014abb50a9a61cadaa6780b70744f1caf9c5c8eb27c991f1fef2104eafcd9b
+Firmas generadas; comparar entre plataformas antes de declarar equivalencia.
+Entorno: Colab
+Ruta de resultados: /content/drive/MyDrive/MAA/Fundamentos de Big Data/BigData_Emergencias_123/Unidad5_Portabilidad/Ejecuciones/bd4035b5a1174a81ac928cebd0418936

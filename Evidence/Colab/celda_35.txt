@@ -1,0 +1,107 @@
+Calentamiento | 24 meses | 1 particiones
+Calentamiento | 24 meses | 2 particiones
+Calentamiento | 24 meses | 4 particiones
+Calentamiento | 24 meses | 8 particiones
+Calentamiento | 6 meses | 4 particiones
+Calentamiento | 12 meses | 4 particiones
+Calentamiento | 18 meses | 4 particiones
+24 meses | 1 particiones | Ejecución 1 | 4.4124 s
+24 meses | 2 particiones | Ejecución 1 | 5.7416 s
+24 meses | 4 particiones | Ejecución 1 | 4.2380 s
+24 meses | 8 particiones | Ejecución 1 | 4.3680 s
+6 meses | 4 particiones | Ejecución 1 | 1.7862 s
+12 meses | 4 particiones | Ejecución 1 | 2.5837 s
+18 meses | 4 particiones | Ejecución 1 | 3.2702 s
+18 meses | 4 particiones | Ejecución 2 | 3.1030 s
+12 meses | 4 particiones | Ejecución 2 | 2.0144 s
+6 meses | 4 particiones | Ejecución 2 | 1.2558 s
+24 meses | 8 particiones | Ejecución 2 | 5.1803 s
+24 meses | 4 particiones | Ejecución 2 | 4.1844 s
+24 meses | 2 particiones | Ejecución 2 | 4.1188 s
+24 meses | 1 particiones | Ejecución 2 | 4.8131 s
+24 meses | 1 particiones | Ejecución 3 | 4.4799 s
+24 meses | 2 particiones | Ejecución 3 | 4.1373 s
+24 meses | 4 particiones | Ejecución 3 | 4.9398 s
+24 meses | 8 particiones | Ejecución 3 | 4.7498 s
+6 meses | 4 particiones | Ejecución 3 | 1.3518 s
+12 meses | 4 particiones | Ejecución 3 | 2.2936 s
+18 meses | 4 particiones | Ejecución 3 | 3.5983 s
+Configuración original de Spark: RESTAURADA
+
+A. PARTICIONES DE PROCESAMIENTO
+
+   Meses  Particiones_shuffle  Ejecuciones  Registros_entrada  \
+0     24                    1            3             243059   
+1     24                    2            3             243059   
+2     24                    4            3             243059   
+3     24                    8            3             243059   
+
+   Incidentes_salida  Tiempo_promedio_s  Tiempo_mediana_s  \
+0             223978             4.5684            4.4799   
+1             223978             4.6659            4.1373   
+2             223978             4.4541            4.2380   
+3             223978             4.7660            4.7498   
+
+   Desviacion_estandar_s  Throughput_promedio_reg_s  
+0                 0.2145                 53280.4222  
+1                 0.9316                 53364.1364  
+2                 0.4215                 54881.1045  
+3                 0.4064                 51245.8288  
+
+B. ESCALABILIDAD POR VOLUMEN
+
+   Meses  Particiones_shuffle  Ejecuciones  Registros_entrada  \
+0      6                    4            3              66028   
+1     12                    4            3             129193   
+2     18                    4            3             187881   
+3     24                    4            3             243059   
+
+   Incidentes_salida  Tiempo_promedio_s  Tiempo_mediana_s  \
+0              60438             1.4646            1.3518   
+1             118409             2.2972            2.2936   
+2             172739             3.3238            3.2702   
+3             223978             4.4541            4.2380   
+
+   Desviacion_estandar_s  Throughput_promedio_reg_s  Factor_volumen  \
+0                 0.2826                 46129.3074          1.0000   
+1                 0.2847                 56822.1230          1.9566   
+2                 0.2520                 56738.2332          2.8455   
+3                 0.4215                 54881.1045          3.6812   
+
+   Factor_tiempo  
+0         1.0000  
+1         1.6967  
+2         2.4191  
+3         3.1350  
+Equivalencia inicial: CONFIRMADA
+Sin particionar | Ejecución 1 | 0.4006 s
+Particionado | Ejecución 1 | 0.1726 s
+Particionado | Ejecución 2 | 0.1449 s
+Sin particionar | Ejecución 2 | 0.1880 s
+Sin particionar | Ejecución 3 | 0.1953 s
+Particionado | Ejecución 3 | 0.1564 s
+
+C. PARTICIONAMIENTO FÍSICO
+
+        Estrategia  Ejecuciones  Incidentes  Tiempo_promedio_s  \
+0     Particionado            3        8740             0.1580   
+1  Sin particionar            3        8740             0.2613   
+
+   Tiempo_mediana_s  Desviacion_estandar_s  Archivos_totales  \
+0            0.1564                 0.0139                24   
+1            0.1953                 0.1207                 2   
+
+   Archivos_elegibles  Tamano_total_MiB  Tamano_elegible_MiB  
+0                   1            3.8448               0.1557  
+1                   2            3.6901               3.6901  
+
+INDICADORES COMPARATIVOS
+
+                                Indicador  Resultado
+0     Mejor número de particiones shuffle     2.0000
+1                Mejor tiempo mediana (s)     4.1373
+2             Factor de volumen 24M vs 6M     3.6812
+3              Factor de tiempo 24M vs 6M     3.1350
+4           Aceleración Partition Pruning     1.2483
+5  Reducción tiempo Partition Pruning (%)    19.8916
+Benchmark de particionamiento: EXITOSO

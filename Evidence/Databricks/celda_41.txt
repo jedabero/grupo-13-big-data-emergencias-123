@@ -1,0 +1,12 @@
+                 Indicador   Resultado
+0   Incidentes disponibles      223978
+1                 Columnas          14
+2            Fecha inicial  2024-11-01
+3              Fecha final  2026-10-31
+4         Días disponibles         730
+5     Períodos disponibles          24
+6   Categorías geográficas          22
+7      Tipos de emergencia          27
+8  Memoria DataFrame (MiB)       92.12
+9      Tiempo de carga (s)      3.7782
+Conexión Gold-Dashboard: EXITOSA
